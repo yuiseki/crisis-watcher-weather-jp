@@ -18,7 +18,7 @@
     "alerts",
     "japan"
   ],
-  "license": "ISC",
+  "license": "Apache-2.0",
   "type": "commonjs",
   "devDependencies": {
     "@types/node": "^24.3.1",
