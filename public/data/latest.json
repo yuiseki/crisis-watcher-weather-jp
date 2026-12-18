@@ -1,10 +1,153 @@
 {
-  "generatedAt": "2026-12-18T19:37:27.385Z",
+  "generatedAt": "2026-12-18T23:29:08.255Z",
   "timeZone": "Asia/Tokyo",
-  "hourPath": "2026/12/19/04",
+  "hourPath": "2026/12/19/08",
   "source": "http://www.data.jma.go.jp/developer/xml/feed/extra.xml",
-  "totalItems": 45,
+  "totalItems": 46,
   "items": [
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218212626_0_VPWW53_030000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【岩手県気象警報・注意報】沿岸北部では、強風に注意してください。",
+      "observedAt": "2026-12-18T21:26:25.000Z",
+      "placeCountry": "日本",
+      "placePref": "岩手県",
+      "placeCity": null,
+      "latitude": 39.5713763,
+      "longitude": 141.4253574
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218212150_0_VPWW53_020000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【青森県気象警報・注意報】青森県では、風雪や高波に注意してください。",
+      "observedAt": "2026-12-18T21:21:49.000Z",
+      "placeCountry": "日本",
+      "placePref": "青森県",
+      "placeCity": null,
+      "latitude": 40.886943,
+      "longitude": 140.590121
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218202107_0_VPWW53_200000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【長野県気象警報・注意報】中部では、濃霧による視程障害に注意してください。",
+      "observedAt": "2026-12-18T20:21:05.000Z",
+      "placeCountry": "日本",
+      "placePref": "長野県",
+      "placeCity": null,
+      "latitude": 36.1143945,
+      "longitude": 138.0319015
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218195828_0_VPWW53_460040.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、土砂災害や強風、高波、落雷に注意してください。",
+      "observedAt": "2026-12-18T19:58:27.000Z",
+      "placeCountry": "日本",
+      "placePref": "鹿児島県",
+      "placeCity": null,
+      "latitude": 31.521587,
+      "longitude": 130.5474077
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218195815_0_VPWW53_130000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【東京都気象警報・注意報】伊豆諸島北部、伊豆諸島南部では、強風や高波に注意してください。",
+      "observedAt": "2026-12-18T19:58:13.000Z",
+      "placeCountry": "日本",
+      "placePref": "東京都",
+      "placeCity": null,
+      "latitude": 35.6828387,
+      "longitude": 139.7594549
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218195808_0_VPWW53_180000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【福井県気象警報・注意報】福井県では、高波に注意してください。",
+      "observedAt": "2026-12-18T19:58:07.000Z",
+      "placeCountry": "日本",
+      "placePref": "福井県",
+      "placeCity": null,
+      "latitude": 35.9263502,
+      "longitude": 136.6068127
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218195806_0_VPWW53_160000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【富山県気象警報・注意報】東部では、高波に注意してください。",
+      "observedAt": "2026-12-18T19:58:05.000Z",
+      "placeCountry": "日本",
+      "placePref": "富山県",
+      "placeCity": null,
+      "latitude": 36.6468015,
+      "longitude": 137.2183531
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218195805_0_VPWW53_170000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【石川県気象警報・注意報】石川県では、高波や落雷に注意してください。",
+      "observedAt": "2026-12-18T19:58:04.000Z",
+      "placeCountry": "日本",
+      "placePref": "石川県",
+      "placeCity": null,
+      "latitude": 36.9888678,
+      "longitude": 136.8163563
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218195804_0_VPWW53_150000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【新潟県気象警報・注意報】新潟県では、高波に注意してください。中越、上越では、落雷に注意してください。",
+      "observedAt": "2026-12-18T19:58:02.000Z",
+      "placeCountry": "日本",
+      "placePref": "新潟県",
+      "placeCity": null,
+      "latitude": 37.6452283,
+      "longitude": 138.7669125
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218195801_0_VPWW53_060000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【山形県気象警報・注意報】山形県では、高波に注意してください。",
+      "observedAt": "2026-12-18T19:58:00.000Z",
+      "placeCountry": "日本",
+      "placePref": "山形県",
+      "placeCity": null,
+      "latitude": 38.4746705,
+      "longitude": 140.083237
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218195800_0_VPWW53_030000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【岩手県気象警報・注意報】沿岸北部、沿岸南部では、強風に注意してください。内陸では、風雪に注意してください。沿岸北部では、高波に注意してください。",
+      "observedAt": "2026-12-18T19:57:58.000Z",
+      "placeCountry": "日本",
+      "placePref": "岩手県",
+      "placeCity": null,
+      "latitude": 39.5713763,
+      "longitude": 141.4253574
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218195758_0_VPWW53_050000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【秋田県気象警報・注意報】秋田県では、高波に注意してください。",
+      "observedAt": "2026-12-18T19:57:56.000Z",
+      "placeCountry": "日本",
+      "placePref": "秋田県",
+      "placeCity": null,
+      "latitude": 39.6898802,
+      "longitude": 140.342608
+    },
+    {
+      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218195757_0_VPWW53_020000.xml",
+      "title": "気象特別警報・警報・注意報",
+      "content": "【青森県気象警報・注意報】青森県では、風雪や高波に注意してください。",
+      "observedAt": "2026-12-18T19:57:55.000Z",
+      "placeCountry": "日本",
+      "placePref": "青森県",
+      "placeCity": null,
+      "latitude": 40.886943,
+      "longitude": 140.590121
+    },
     {
       "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218192914_0_VPWW53_170000.xml",
       "title": "気象特別警報・警報・注意報",
@@ -367,138 +510,6 @@
       "placeCity": null,
       "latitude": 34.9332488,
       "longitude": 138.0955398
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218124927_0_VPWW53_460040.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、土砂災害や強風、高波、落雷に注意してください。",
-      "observedAt": "2026-12-18T12:49:26.000Z",
-      "placeCountry": "日本",
-      "placePref": "鹿児島県",
-      "placeCity": null,
-      "latitude": 31.521587,
-      "longitude": 130.5474077
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218121717_0_VPWW53_020000.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【青森県気象警報・注意報】青森県では、風雪や高波に注意してください。",
-      "observedAt": "2026-12-18T12:17:16.000Z",
-      "placeCountry": "日本",
-      "placePref": "青森県",
-      "placeCity": null,
-      "latitude": 40.886943,
-      "longitude": 140.590121
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218121138_0_VPWW53_060000.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【山形県気象警報・注意報】山形県では、高波に注意してください。",
-      "observedAt": "2026-12-18T12:11:37.000Z",
-      "placeCountry": "日本",
-      "placePref": "山形県",
-      "placeCity": null,
-      "latitude": 38.4746705,
-      "longitude": 140.083237
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218121137_0_VPWW53_050000.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【秋田県気象警報・注意報】沿岸では、風雪に注意してください。秋田県では、高波に注意してください。",
-      "observedAt": "2026-12-18T12:11:36.000Z",
-      "placeCountry": "日本",
-      "placePref": "秋田県",
-      "placeCity": null,
-      "latitude": 39.6898802,
-      "longitude": 140.342608
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218120834_0_VPWW53_310000.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【鳥取県気象警報・注意報】注意報を解除します。",
-      "observedAt": "2026-12-18T12:08:33.000Z",
-      "placeCountry": "日本",
-      "placePref": "鳥取県",
-      "placeCity": null,
-      "latitude": 35.3555075,
-      "longitude": 133.8678525
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218120833_0_VPWW53_320000.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【島根県気象警報・注意報】隠岐では、高波に注意してください。",
-      "observedAt": "2026-12-18T12:08:32.000Z",
-      "placeCountry": "日本",
-      "placePref": "島根県",
-      "placeCity": null,
-      "latitude": 34.9418212,
-      "longitude": 132.537439
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218120200_0_VPWW53_460040.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、土砂災害や強風、高波、落雷に注意してください。",
-      "observedAt": "2026-12-18T12:01:58.000Z",
-      "placeCountry": "日本",
-      "placePref": "鹿児島県",
-      "placeCity": null,
-      "latitude": 31.521587,
-      "longitude": 130.5474077
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218114423_0_VPWW53_220000.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【静岡県気象警報・注意報】中部、伊豆、西部では、強風に注意してください。伊豆では、高波に注意してください。",
-      "observedAt": "2026-12-18T11:44:22.000Z",
-      "placeCountry": "日本",
-      "placePref": "静岡県",
-      "placeCity": null,
-      "latitude": 34.9332488,
-      "longitude": 138.0955398
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218113911_0_VPWW53_120000.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【千葉県気象警報・注意報】注意報を解除します。",
-      "observedAt": "2026-12-18T11:39:09.000Z",
-      "placeCountry": "日本",
-      "placePref": "千葉県",
-      "placeCity": null,
-      "latitude": 35.549399,
-      "longitude": 140.2647303
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218113756_0_VPWW53_090000.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【栃木県気象警報・注意報】注意報を解除します。",
-      "observedAt": "2026-12-18T11:37:55.000Z",
-      "placeCountry": "日本",
-      "placePref": "栃木県",
-      "placeCity": null,
-      "latitude": 36.6782167,
-      "longitude": 139.8096549
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218103712_0_VPWW53_190000.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【山梨県気象警報・注意報】注意報を解除します。",
-      "observedAt": "2026-12-18T10:37:11.000Z",
-      "placeCountry": "日本",
-      "placePref": "山梨県",
-      "placeCity": null,
-      "latitude": 35.6399328,
-      "longitude": 138.6380495
-    },
-    {
-      "originId": "https://www.data.jma.go.jp/developer/xml/data/20261218093010_0_VPWW53_070000.xml",
-      "title": "気象特別警報・警報・注意報",
-      "content": "【福島県気象警報・注意報】注意報を解除します。",
-      "observedAt": "2026-12-18T09:30:08.000Z",
-      "placeCountry": "日本",
-      "placePref": "福島県",
-      "placeCity": null,
-      "latitude": 37.3662591,
-      "longitude": 140.2511854
     }
   ]
 }
